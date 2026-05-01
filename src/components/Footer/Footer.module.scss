@@ -1,0 +1,13 @@
+@use '../../style/globals' as globals;
+
+.footer{
+    text-align: center;
+    p{
+    color: globals.$color_pink
+    }
+    a{
+        text-decoration: none;
+        color: globals.$color_pink;
+
+    }
+}

@@ -1,0 +1,33 @@
+@use '../../style/globals';
+
+.modalOuterDiv {
+     position: fixed;
+     top: 0;
+     bottom: 0;
+     left: 0;
+     right: 0;
+     background-color: #ffffff1a;
+
+
+}
+
+.modalHide {
+    display: none;
+}
+
+.modalInnerDiv {
+    width: 60%;
+    min-height: 250px;
+    background-color: globals.$color_pink;
+    margin: auto;
+    margin-top: 25%;
+    border-radius: 25px;
+}
+
+p{
+    text-align: center;
+    padding-top: 12px;
+}
+
+
+

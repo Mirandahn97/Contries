@@ -1,0 +1,6 @@
+@use './style/_globals.scss' as globals;
+
+body {
+    background-color: globals.$color_blue;
+    font-family:"Smooch Sans", sans-serif;
+}
